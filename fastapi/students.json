@@ -1,0 +1,37 @@
+{
+  "S001": {
+    "name": "Aarav Sharma",
+    "age": 21,
+    "email": "aarav.sharma@example.com",
+    "course": "python",
+    "marks": 88
+  },
+  "S002": {
+    "name": "Diya Patel",
+    "age": 22,
+    "email": "diya.patel@example.com",
+    "course": "Data Science",
+    "marks": 92
+  },
+  "S003": {
+    "name": "Rohan Verma",
+    "age": 20,
+    "email": "rohan.verma@example.com",
+    "course": "web development",
+    "marks": 79
+  },
+  "S004": {
+    "name": "Ananya Iyer",
+    "age": 23,
+    "email": "ananya.iyer@example.com",
+    "course": "devops",
+    "marks": 85
+  },
+  "S005": {
+    "name": "Kabir Singh",
+    "age": 22,
+    "email": "kabir.singh@example.com",
+    "course": "Data Science",
+    "marks": 90
+  }
+}
